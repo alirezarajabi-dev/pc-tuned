@@ -1,0 +1,36 @@
+<img src="images/pc-tuned-robot.png" width="110" align="right" alt="PC Tuned">
+
+# PC Tuned · Keep your PC in tune.
+
+A free, friendly Windows app that checks, cleans and speeds up a PC in one click — safely, reversibly and fully offline. Designed and written by Alireza Rajabi.
+
+**Download:** [PC-Tuned-Setup.zip](download/PC-Tuned-Setup.zip) · Windows 10 and 11 · about 1 MB
+
+## About the project
+- **BOOST MY PC** — one click cleans junk, runs SSD TRIM, refreshes the network cache and re-checks health, then shows a before-and-after report
+- **Health score and tips** — free space, memory, updates, startup load and battery, explained in plain words
+- **Cleaner** — temporary files, browser cache (passwords and logins are kept), thumbnails and old update downloads, with the size of each and a note on anything that couldn't be removed
+- **Startup apps** — simple on/off switches, with the ones that are safe to turn off clearly marked
+- **Memory and power** — the heaviest apps with honest advice for each, plus Power Mode and a read-only view of virtual memory
+- **All your drives** — internal, USB, external and network drives with free-space bars; USB drives are detected when plugged in and eject safely
+- **USB format** — FAT32 for copiers and TVs, exFAT for big files and Mac, NTFS for backups; a drive with files on it needs its letter typed first
+- **Health check** — Defender, Firewall, BitLocker, recovery, backups, SSD and battery, plus Windows' own DISM and SFC repair
+- **Big files, undo and history** — find what takes space, put any setting back, and see every action by day
+- Light and dark modes, eight color themes, pause and stop for every long task
+
+## Safety
+PC Tuned never touches personal files, browser passwords or cookies, Windows backups, BitLocker, Defender, Firewall or Windows Update settings. It never turns off the page file and never defragments an SSD. It runs only when you open it and sends nothing anywhere.
+
+## Install
+1. Download [PC-Tuned-Setup.zip](download/PC-Tuned-Setup.zip) and open it.
+2. Run **Install PC Tuned** and click **Yes** once.
+3. PC Tuned opens, and its icon is on the Desktop and in the Start menu.
+
+The installer isn't code-signed yet, so Windows may show "Windows protected your PC" the first time: choose **More info → Run anyway**.
+
+## Source code
+This repository is a showcase only. The source code is private and is not published here.
+
+<img src="images/ar-logo.png" width="44" alt="AR"> Made with ❤ by **Alireza Rajabi** · support@bizkonic.com
+
+© 2026 Alireza Rajabi. All rights reserved.
