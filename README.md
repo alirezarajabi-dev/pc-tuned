@@ -18,6 +18,15 @@ A free, friendly Windows app that checks, cleans and speeds up a PC in one click
 - **Big files, undo and history** — find what takes space, put any setting back, and see every action by day
 - Light and dark modes, eight color themes, pause and stop for every long task
 
+## Screenshots
+<p>
+<img src="screenshots/1-home.png" width="420" alt="Home">
+<img src="screenshots/2-cleaner.png" width="420" alt="Cleaner">
+<img src="screenshots/3-memory.png" width="420" alt="Memory and power">
+<img src="screenshots/4-usb-format.png" width="420" alt="USB format">
+<img src="screenshots/5-health-check.png" width="420" alt="Health check">
+</p>
+
 ## Safety
 PC Tuned never touches personal files, browser passwords or cookies, Windows backups, BitLocker, Defender, Firewall or Windows Update settings. It never turns off the page file and never defragments an SSD. It runs only when you open it and sends nothing anywhere.
 
