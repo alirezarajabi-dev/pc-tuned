@@ -7,7 +7,7 @@ Keep your PC in tune.
 PC Tuned is a free Windows app that checks, cleans and speeds up a PC with one click. It's safe, every change can be undone, and it works completely offline. I designed and wrote it myself.
 
 **Download:** [PC-Tuned-Setup.zip](download/PC-Tuned-Setup.zip)
-Version 6.7 for Windows 10 and 11, about 2 MB.
+Version 7.1 for Windows 10 and 11, about 2 MB.
 
 ## What it does
 - **BOOST MY PC:** One click cleans junk files, runs SSD TRIM, refreshes the network cache and checks the PC again. Then it shows you what changed.
