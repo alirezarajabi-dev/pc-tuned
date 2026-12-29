@@ -25,6 +25,8 @@ It also has light and dark modes, eight color themes, and you can pause or stop 
 ## Screenshots
 <p>
 <img src="screenshots/1-home.png" width="420" alt="Home">
+<img src="screenshots/2-cleaner.png" width="420" alt="Cleaner, what is safe to clean">
+<img src="screenshots/2-cleaner-choice.png" width="420" alt="Cleaner, your choice and look for yourself">
 <img src="screenshots/3-memory.png" width="420" alt="Memory and power">
 <img src="screenshots/4-usb-format.png" width="420" alt="USB format">
 <img src="screenshots/5-health-check.png" width="420" alt="Health check">
